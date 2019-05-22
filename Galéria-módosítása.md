@@ -14,3 +14,14 @@ Nyissuk le a `mandak_database` alatt az `events` táblát. Ez a tábla tartalmaz
 
 ## Törlés
 Egy eseményt a _Törlés_ gombra kattintva törölhetünk. Ezután már nem fog megjelenni a galériában.
+
+
+# Címek, leírások
+Az események címeit, leírásait az `eventtexts` tábla tartalmazza. Ennek szerkezete:
+* `Title`: Az esemény címe.
+* `Description`: Az esemény leírása. Az esemény oldalán jelenik meg. `NULL` azt jelenit, még nincs megadva.
+* `Language`: A leírás nyelve. Magyar: 1, jelenleg csak ezt támogatjuk.
+* `EventId`: Az esemény azonosítój az `events` táblában.
+
+## Módosítás
+A mezőre duplán kattintva módosíthatjuk annak tartalmát.
