@@ -1,1 +1,0 @@
-* [Adatbázis](https://github.com/bzfelix/Mandak/wiki/Adatb%C3%A1zis)
