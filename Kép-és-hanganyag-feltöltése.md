@@ -1,5 +1,6 @@
 # FTP szerver elérése
 * https://saas.aspnet.hu/
+* Ha a fenti nem működik, megpróbálhatjuk a következő linket is: [http://www.txftp.com/](http://www.txftp.com/). Itt viszont napi limit van. FTP server address: `5.189.144.115`
 * Felhasználónevet és jelszót Félix és Pisti tudják.
 
 # Fájlok feltöltése
