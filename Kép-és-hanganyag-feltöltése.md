@@ -23,4 +23,5 @@
 3. Upload (Lehetőségünk van több fájlt egyszerre feltölteni, ha előtte zip-be csomagoljuk. Feltöltés után az Unzip-re kattintva tudjuk kicsomagolni.) Ha van már ilyen nevű fájl, akkor az felülíródik feltöltéskor.
 4. Ha a felvételek száma változik, [állítsuk be a `NumberOfAudios` mezőt az adatbázisban](https://github.com/bzfelix/Mandak/wiki/Gal%C3%A9ria-m%C3%B3dos%C3%ADt%C3%A1sa).
 
-
+## Videó feltöltése
+Lásd [itt](https://github.com/bzfelix/Mandak/wiki/Gal%C3%A9ria-m%C3%B3dos%C3%ADt%C3%A1sa#vide%C3%B3-felt%C3%B6lt%C3%A9se).
