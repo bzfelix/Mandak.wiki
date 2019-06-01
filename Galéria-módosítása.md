@@ -24,6 +24,17 @@ Egy eseményt a _Törlés_ gombra kattintva törölhetünk. Ezután már nem fog
 
 Sikeres esetben három zöld pipa jelenik meg a képenyőn.
 
+## Videó feltöltése
+
+Videók közvetlenül nem, csak YouTube-on keresztül lehet feltölteni.
+1. Másoljuk át a [videó feltöltő szkriptet](https://github.com/bzfelix/Mandak/blob/master/DataAccess/SqlScripts/InsertVideos.sql) az SQL szerkesztőbe.
+2. Nyissuk meg YouTube-on a feltölteni kívánt videót.
+3. Kattintsunk a `Megosztás`, majd a `Beágyazás` gombra.
+4. A képernyőn megjelenik egy HTML kód a videó beágyazásához. Itt az `src="..."` részből másoljuk át a videó elérési útvonalát a szkriptbe, idézőjelek nélkül.
+5. Módosítsuk a szkriptben a `publicId`-t, annak megfelelően, hogy melyik videóhoz szeretnénk feltölteni a videót.
+5. Kattintsunnk az `Indítás` gombra.
+
+Sikeres esetben 1 zöld pipa jelzi, hogy sikerült a videó feltöltése.
 
 # Címek, leírások
 Az események címeit, leírásait az `eventtexts` tábla tartalmazza. Ennek szerkezete:
