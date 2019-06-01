@@ -15,6 +15,15 @@ Nyissuk le a `mandak_database` alatt az `events` táblát. Ez a tábla tartalmaz
 ## Törlés
 Egy eseményt a _Törlés_ gombra kattintva törölhetünk. Ezután már nem fog megjelenni a galériában.
 
+## Új esemény hozzáadása
+1. Hozzunk létre egy mappát a fájloknak azz `events` mappában és töltsük fel ide a képeket, hanganyagokat. ([Fájlok feltöltése](https://github.com/bzfelix/Mandak/wiki/K%C3%A9p-%C3%A9s-hanganyag-felt%C3%B6lt%C3%A9se#f%C3%A1jlok-felt%C3%B6lt%C3%A9se))
+2. Lépjünk be az adatábis kezelőbe.
+3. Válasszuk ki a `mandak_database` adatbázist, majd válasszuk az `SQL` fület.
+4. Másoljuk át, és módosítsuk az esemény adataival a [ezt](https://github.com/bzfelix/Mandak/blob/master/DataAccess/SqlScripts/InsertEvents.sql) a szkriptet. **`PublicId`-nak pontosan azt a nevet adjuk, mint a mappának!**
+5. Kattintsunk az `Indítás gombra`.
+
+Sikeres esetben három zöld pipa jelenik meg a képenyőn.
+
 
 # Címek, leírások
 Az események címeit, leírásait az `eventtexts` tábla tartalmazza. Ennek szerkezete:
