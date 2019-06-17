@@ -1,1 +1,0 @@
-Itt vannak a Mandák weboldal üzemeltetéséhez szükséges információk.
