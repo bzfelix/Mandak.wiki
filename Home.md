@@ -1,1 +1,1 @@
-Welcome to the Mandak wiki!
+* [Fájlok feltöltése](https://github.com/bzfelix/Mandak/wiki/K%C3%A9p-%C3%A9s-hanganyag-felt%C3%B6lt%C3%A9se#f%C3%A1jlok-felt%C3%B6lt%C3%A9se)
